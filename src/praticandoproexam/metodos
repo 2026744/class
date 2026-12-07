@@ -1,0 +1,26 @@
+System.out.println(): mostra na tela e pula linha
+System.out.print(): mostra na tela sem pular linha
+nextLine(): lê uma linha inteira de texto
+nextInt(): lê um número inteiro
+nextDouble(): lê um número decimal
+hasNextInt(): verifica se o próximo valor é um inteiro
+hasNextLine(): verifica se ainda existe outra linha para ler
+hasNext(): verifica se ainda existe algo para ler
+length(): diz quantos caracteres a String tem
+trim(): remove os espaços do começo e do fim
+equals(): compara se dois textos são exatamente iguais
+equalsIgnoreCase(): compara textos ignorando maiúsculas e minúsculas
+toUpperCase(): converte o texto para maiúsculas
+toLowerCase(): converte o texto para minúsculas
+startsWith(): verifica se o texto começa com algo
+endsWith(): verifica se o texto termina com algo
+substring(): pega um pedaço do texto
+indexOf(): diz a posição de algo no texto (devolve -1 se não achar)
+matches(): verifica se o texto segue um padrão, como só números ou só letras
+Integer.parseInt(): converte texto em número inteiro
+Double.parseDouble(): converte texto em número decimal
+Integer.toString(): converte número inteiro em texto
+Double.toString(): converte número decimal em texto
+write(): escreve um texto no arquivo
+newLine(): pula linha dentro do arquivo
+close(): fecha o arquivo e salva as mudanças
